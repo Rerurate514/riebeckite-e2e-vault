@@ -39,3 +39,5 @@ You can link to a folder, too: [[notes]].
 Publication timing sample 1214P3.
 
 Publication timing sample 1214Q3.
+
+Publication timing sample 1214R3.
